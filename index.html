@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="stylesheet" href="/src/colorscheme.css" />
+    <link rel="stylesheet" href="/src/font.css" />
+    <script type="module" src="/src/main.ts" defer></script>
+    <script type="module" src="/src/zoom.ts" defer></script>
+    <script type="module" src="/src/pan.ts" defer></script>
+    <script type="module" src="/src/error_toats.ts" defer></script>
+    <script type="module" src="/src/window_control.ts" defer></script>
+    
+    <title>Tuassiff Viewer</title>
+</head>
+
+<body>
+    <main class="container">
+        
+        <div id="toast">
+            <h1 id="h1-toast">Invalid magic</h1>
+            <p id="p-toast">The file doesn't start with the required magic bytes. Likely not a valid tuassiff file</p>
+            <div id="div-toast-duration"></div>
+        </div>
+
+        <top-ribbon id="top-ribbon" data-tauri-drag-region>
+            <button id="button-open-file" title="Open a tuassiff image">Open File</button>
+            <div class="flex-filler"></div>
+            <span id="span-file-path" title="Click to copy">Open some file</span>
+            <div class="flex-filler"></div>
+            <div id="div-window-control-container">
+                <button class="button-window-control" id="button-minimize-window"></button>
+                <button class="button-window-control" id="button-maximize-window"></button>
+                <button class="button-window-control" id="button-close-window"></button>
+            </div>
+        </top-ribbon>
+
+        <div id="canvas-container">
+            <canvas id="canvas-image"></canvas>
+        </div>
+        
+        <bottom-ribbon id="bottom-ribbon">
+            <span id="span-resolution" title="Image resolution">N / A</span>
+            <span id="span-filesize" title="Size of image file">N / A</span>
+            <div class="flex-filler"></div>
+            <div id="div-zoom-container">
+                <button id="button-transform-reset" title="Reset zoom and pan"></button>
+                <button id="button-zoom-out" title="Zoom out"></button>
+                <span id="span-zoom">100%</span>
+                <button id="button-zoom-in" title="Zoom in"></button>
+            </div>
+        
+        </bottom-ribbon>
+    </main>
+</body>
+
+</html>

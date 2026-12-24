@@ -1,0 +1,25 @@
+{
+    "name": "tuassiff_viewer",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "license": "Apache-2.0",
+    "author": {
+        "name": "TaXi0k"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build",
+        "preview": "vite preview",
+        "tauri": "tauri"
+    },
+    "dependencies": {
+        "@tauri-apps/api": "^2",
+        "@tauri-apps/plugin-opener": "^2"
+    },
+    "devDependencies": {
+        "@tauri-apps/cli": "^2",
+        "vite": "^8.0.16",
+        "typescript": "~6.0.3"
+    }
+}

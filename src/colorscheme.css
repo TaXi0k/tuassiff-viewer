@@ -1,0 +1,25 @@
+:root {
+    --background: #F4F1EC;
+    --checker-overlay: #111010;
+    --checker-overlay-opacity: 7.5%;
+    --ribbon-fill: rgba(248, 245, 240, 0.62);
+    --ribbon-border: rgba(255, 255, 255, 0.75);
+    --text: #1C1917;
+    --accent: #2557FF;
+    --error: #cc1f1f;
+
+    --checker-size: 24px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #111010;
+        --checker-overlay: #F4F1EC;
+        --checker-overlay-opacity: 7.5%;
+        --ribbon-fill: rgba(26, 23, 22, 0.58);
+        --ribbon-border: rgba(255, 245, 235, 0.12);
+        --text: #FAF8F5;
+        --accent: #6C8EEF;
+        --error: #ef6c80;
+    }
+}
