@@ -43,7 +43,7 @@ No metadata panel - there is no metadata. No rotate - train your neck, you likel
 
 Grab the installer for your platform from the [latest release](https://github.com/TaXi0k/tuassiff-viewer/releases/latest):
 - **Windows**: `.msi` / NSIS `.exe`
-- **Linux**: `.deb` / AppImage
+- **Linux**: `.deb` / `.AppImage` / `.rpm`
 - **\*BSD**: nah
 - **macOS**: no
 
