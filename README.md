@@ -1,3 +1,5 @@
+![Tuassiff Viewer](/assets/banner.svg)
+
 **The only way to look at a Tuassiff image. Which is to say, the only way to look at a file nobody should be using.**
 
 The official viewer for [**tuassiff**](https://crates.io/crates/tuassiff/) - the Totally Unoptimized and Super Slow Image File Format.
