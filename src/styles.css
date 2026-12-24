@@ -1,6 +1,6 @@
 body {
     background-color: var(--background);
-    & * {overflow: hidden; }
+    & * { overflow: hidden;}
 }
 
 body, .container {
@@ -12,6 +12,7 @@ body, .container {
 .container {
     width: 100vw;
     height: 100vh;
+    isolation: isolate;
     display: grid;
     grid-template-rows: auto minmax(0, 1fr) auto;
 
@@ -32,6 +33,12 @@ body, .container {
     min-height: 0;
     justify-content: center;
     align-items: center;
+    overflow: visible !important;
+    isolation: auto;
+    transform: auto;
+    filter: none;
+    will-change: auto;
+    contain: none;
 }
 
 #canvas-image {
@@ -53,10 +60,10 @@ top-ribbon {
 
     background-color: var(--ribbon-fill);
     backdrop-filter: blur(10px) saturate(1.75);
-    -webkit-backdrop-filter: blur(20px) saturate(150%);
     border-bottom: 1px solid var(--ribbon-border);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.333);
-    filter: drop-shadow();
+
+    & * {overflow: hidden;}
 
     & #button-open-file {
         display: inline-flex;
@@ -174,7 +181,6 @@ bottom-ribbon {
 
     background-color: var(--ribbon-fill);
     backdrop-filter: blur(10px) saturate(1.75);
-    -webkit-backdrop-filter: blur(20px) saturate(150%);
     border-top: 1px solid var(--ribbon-border);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.333);
 
@@ -265,7 +271,6 @@ bottom-ribbon {
 
     background: linear-gradient(90deg, color-mix(in srgb, var(--error) 30%, var(--ribbon-fill)), var(--ribbon-fill));
     backdrop-filter: blur(10px) saturate(1.75);
-    -webkit-backdrop-filter: blur(25px) saturate(150%);
 
     display: none;
 
